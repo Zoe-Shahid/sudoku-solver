@@ -155,3 +155,12 @@ The program handles standard 9×9 Sudoku only. It uses recursive search with a m
 ## Acknowledgment
 
 The AI Escargot puzzle and its expected solution are included as a backtracking test fixture, with source references documented in `tests/cli_backtracking_test.cmake`.
+---
+
+## Copyright
+
+© 2026 Zoe-Shahid. All rights reserved.
+
+This project and its original source code are protected by copyright. No permission is granted to copy, modify, distribute, or reuse this work without prior written permission from the copyright holder.
+
+Third-party materials, if any, remain subject to their respective owners' rights.
