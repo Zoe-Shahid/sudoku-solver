@@ -51,4 +51,12 @@ if(BUILD_TESTING)
             "-DINVALID_DIR=${CMAKE_CURRENT_SOURCE_DIR}/tests/fixtures"
             -P ${CMAKE_CURRENT_SOURCE_DIR}/tests/cli_input_tests.cmake
     )
+    add_test(
+        NAME sudoku-ai-escargot-backtracking
+        COMMAND ${CMAKE_COMMAND}
+            "-DPROGRAM=$<TARGET_FILE:sudoku-solver>"
+            "-DPUZZLE_FILE=${CMAKE_CURRENT_SOURCE_DIR}/tests/fixtures/ai-escargot.txt"
+            "-DSOLUTION_FILE=${CMAKE_CURRENT_SOURCE_DIR}/tests/fixtures/ai-escargot-solution.txt"
+            -P ${CMAKE_CURRENT_SOURCE_DIR}/tests/cli_backtracking_test.cmake
+    )
 endif()
